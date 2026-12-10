@@ -1,20 +1,20 @@
 {
-  "name": "fastmcp_http",
-  "package": "fastmcp_http",
-  "version": "1.0.0",
-  "title": "مكتبة fastmcp_http للغة APL",
-  "description": "مكتبة fastmcp_http للغة APL. كلمات عربية للغة APL تلف حزمة fastmcp_http.",
-  "entry": "fastmcp_http_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "fastmcp_http"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "fastmcp_http"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-fastmcp_http"
+ "name": "fastmcp_http",
+ "package": "fastmcp_http",
+ "version": "1.0.0",
+ "title": "مكتبة fastmcp_http للغة APL",
+ "description": "تقديم خدمات FastMCP عبر HTTP بأسماء عربية: تسجيل الخوادم وتشغيلها.",
+ "entry": "fastmcp_http_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "fastmcp_http"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "fastmcp_http"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-fastmcp_http"
 }
